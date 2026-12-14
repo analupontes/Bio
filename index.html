@@ -4,69 +4,80 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Ana Lucia Pontes Ferracioli</title>
-<meta name="description" content="Links da Ana Lucia: Instagram da Oi, Bonita!, TikTok e WhatsApp.">
+<meta name="description" content="Links da Ana Lucia: Instagram da Oi, Bonita!, TikTok e WhatsApp da loja.">
 <meta name="theme-color" content="#ff66ad">
 <meta property="og:title" content="Ana Lucia Pontes Ferracioli">
-<meta property="og:description" content="Instagram da Oi, Bonita!, TikTok e WhatsApp.">
+<meta property="og:description" content="Instagram da Oi, Bonita!, TikTok e WhatsApp da loja.">
 <meta property="og:image" content="https://raw.githubusercontent.com/analupontes/Bio/refs/heads/main/analu.jpeg">
 <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/analupontes/Bio/refs/heads/main/299906687_1002630917132304_6906633300840841809_n.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600;1,9..144,800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <filter id="goo">
-    <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="b"/>
-    <feColorMatrix in="b" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 24 -9"/>
-  </filter>
-</svg>
-
 <div class="loader" id="loader" aria-hidden="true"><div class="drop"></div></div>
 
 <div class="bg" aria-hidden="true">
-  <div class="blobs">
-    <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i><i class="blob b5"></i>
+  <div class="mesh"></div>
+  <div class="par" id="par">
+    <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i>
+    <i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><i class="orb o4"></i>
   </div>
+  <i class="star" style="--t:8%;--l:12%;--dl:1s"></i>
+  <i class="star" style="--t:22%;--l:55%;--dl:4s"></i>
+  <i class="star" style="--t:4%;--l:78%;--dl:7s"></i>
   <div class="grain"></div>
 </div>
 <canvas id="sparkles" aria-hidden="true"></canvas>
 
 <main class="stage">
-  <section class="card glass" id="card">
-    <span class="spec" aria-hidden="true"></span>
+  <div class="col">
+    <section class="card glass" id="card">
+      <span class="spec" aria-hidden="true"></span>
+      <span class="sweep" aria-hidden="true"></span>
 
-    <div class="avatar-wrap in" style="--d:.1s">
-      <div class="ring"></div>
-      <img class="avatar" src="https://raw.githubusercontent.com/analupontes/Bio/refs/heads/main/analu.jpeg" alt="Foto de Ana Lucia">
-    </div>
-
-    <h1 class="name in" style="--d:.25s">Ana Lucia</h1>
-    <p class="typed in" style="--d:.35s"><span id="typed"></span><b class="caret"></b></p>
-
-    <nav class="links">
-      <a href="https://www.instagram.com/oiibonita_/" target="_blank" rel="noopener" class="btn ig in" style="--d:.45s">
-        <span class="ico">📸</span><span class="txt">Instagram da Oi, Bonita!</span>
-      </a>
-      <a href="https://www.tiktok.com/@analuciapontess?_r=1&_t=ZS-949CZLELA6X" target="_blank" rel="noopener" class="btn tt in" style="--d:.55s">
-        <span class="ico">🎵</span><span class="txt">TikTok</span>
-      </a>
-      <a href="https://wa.me/554396174585" target="_blank" rel="noopener" class="btn wa in" style="--d:.65s">
-        <span class="ico">💬</span><span class="txt">WhatsApp</span>
-      </a>
-      <button type="button" class="btn store in" id="store" style="--d:.75s">
-        <span class="ico">🛍️</span><span class="txt">Ver catálogo</span><em class="tag">em breve</em>
+      <button type="button" class="share" id="share" aria-label="Compartilhar esta página">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
       </button>
-    </nav>
 
-    <p class="copyright in" style="--d:.9s">© 2026 Programado e feito por João Ricardo, <a href="https://github.com/0jrpg" target="_blank" rel="noopener">@0jrpg</a></p>
-  </section>
+      <button type="button" class="avatar-wrap in" id="avatarBtn" style="--d:.1s" aria-label="Foto da Ana Lucia. Toque para ganhar corações">
+        <i class="glow"></i><i class="ring"></i>
+        <img class="avatar" src="https://raw.githubusercontent.com/analupontes/Bio/refs/heads/main/analu.jpeg" alt="Foto de Ana Lucia" decoding="async">
+      </button>
+
+      <h1 class="name in" id="name" style="--d:.25s" aria-label="Ana Lucia">Ana Lucia</h1>
+      <p class="typed in" style="--d:.35s"><span id="typed"></span><b class="caret"></b></p>
+
+      <nav class="links">
+        <a href="https://www.instagram.com/oiibonita_/" target="_blank" rel="noopener" class="btn ig in" style="--d:.45s">
+          <span class="ico">📸</span><span class="txt">Instagram da Oi, Bonita!</span>
+        </a>
+        <a href="https://www.tiktok.com/@analuciapontess?_r=1&_t=ZS-949CZLELA6X" target="_blank" rel="noopener" class="btn tt in" style="--d:.55s">
+          <span class="ico">🎵</span><span class="txt">TikTok</span>
+        </a>
+        <a href="https://wa.me/554396174585?text=Ol%C3%A1!%20Vim%20pela%20bio%20da%20Oi%2C%20Bonita!" target="_blank" rel="noopener" class="btn wa in" style="--d:.65s">
+          <span class="ico">💬</span><span class="txt">WhatsApp da Oi, Bonita!</span>
+        </a>
+        <button type="button" class="btn store in" id="store" style="--d:.75s">
+          <span class="ico">🛍️</span><span class="txt">Ver catálogo</span><em class="tag">em breve</em>
+        </button>
+      </nav>
+
+      <p class="copyright in" style="--d:.9s">© 2026 Programado e feito por João Ricardo, <a href="https://github.com/0jrpg" target="_blank" rel="noopener">@0jrpg</a></p>
+    </section>
+
+    <div class="marquee in" style="--d:1s" aria-hidden="true">
+      <div class="track">
+        <span>Oi, Bonita! ♥ Instagram ♥ TikTok ♥ WhatsApp ♥ Catálogo em breve ♥ Oi, Bonita! ♥ Instagram ♥ TikTok ♥ WhatsApp ♥ Catálogo em breve ♥ </span>
+        <span>Oi, Bonita! ♥ Instagram ♥ TikTok ♥ WhatsApp ♥ Catálogo em breve ♥ Oi, Bonita! ♥ Instagram ♥ TikTok ♥ WhatsApp ♥ Catálogo em breve ♥ </span>
+      </div>
+    </div>
+  </div>
 </main>
 
-<div class="toast glass" id="toast" role="status" aria-live="polite"></div>
-
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="js/main.js"></script>
 </body>
 </html>
